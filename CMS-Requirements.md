@@ -11,3 +11,10 @@ The following access patterns are currently identified:
 | 1 | get all content | content-overview| content-overview | has only partial content like title and slug for further processing, e.g. for lists |
 | 2 | get content for date| content-2020-04-02 | content-2020-04-02 | same as overview but limited to date |
 | 3 | get content by slug | content-<nanoId> | content-<slug> | slug is defined in contentful |
+
+# Contentful details
+
+## Content models
+* Navigation - A navigation describes the main way to navigate the site and can have multiple targets. maybe even nested
+* Page - The core model for all pages, it contains a slug, content which can be richtext with a certain set of embedded component models (e.g. blog-overview, album, video, etc)
+
